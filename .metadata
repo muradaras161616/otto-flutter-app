@@ -1,0 +1,17 @@
+# This file tracks properties of this Flutter project.
+# Used by Flutter tool to assess capabilities and perform upgrades etc.
+#
+# This file should be version controlled and should not be manually edited.
+
+version:
+  revision: "1fa6fd6e74afcd25b3b20c0f8b6e6e2b83270298"
+  channel: "stable"
+
+project_type: app
+
+# Tracks metadata for the flutter migrate command
+migration:
+  platforms:
+    - platform: root
+      create_revision: 1fa6fd6e74afcd25b3b20c0f8b6e6e2b83270298
+      base_revision: 1fa6fd6e74afcd25b3b20c0f8b6e6e2b83270298
